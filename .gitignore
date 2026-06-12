@@ -1,0 +1,31 @@
+# Secrets
+.env
+gcp-service-account.json
+*.pem
+*.key
+
+# Local queue artefacts
+.local_queue/
+*.jsonl
+*.json
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+pytest-cache-files-*/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
